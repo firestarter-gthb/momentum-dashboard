@@ -30,7 +30,7 @@ const dashboardData = {
                     1.64,
                     -0.88,
                     1.05,
-                    0.9
+                    1.6
                 ]
             },
             {
@@ -48,7 +48,7 @@ const dashboardData = {
                     1.7,
                     -0.09,
                     0.62,
-                    0.65
+                    1.42
                 ]
             },
             {
@@ -66,7 +66,7 @@ const dashboardData = {
                     0.78,
                     -0.16,
                     1.83,
-                    -0.18
+                    0.72
                 ]
             },
             {
@@ -84,7 +84,7 @@ const dashboardData = {
                     1.77,
                     -1.65,
                     1.84,
-                    1.36
+                    2.02
                 ]
             },
             {
@@ -102,7 +102,7 @@ const dashboardData = {
                     2.31,
                     -1.6,
                     -0.07,
-                    1.75
+                    2.22
                 ]
             },
             {
@@ -120,7 +120,7 @@ const dashboardData = {
                     1.67,
                     -1.01,
                     0.55,
-                    1.66
+                    1.85
                 ]
             }
         ]
@@ -1183,7 +1183,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": null
+                        "y": 10.9
                     }
                 ]
             }
@@ -1927,7 +1927,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": null
+                        "y": 11.38
                     }
                 ]
             }
@@ -2512,7 +2512,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": null
+                        "y": 9.74
                     }
                 ]
             }
@@ -3309,7 +3309,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": null
+                        "y": 11.32
                     }
                 ]
             }
@@ -4371,7 +4371,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": null
+                        "y": 11.14
                     }
                 ]
             }
@@ -4532,7 +4532,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 1.26
+                        "y": 1.25
                     }
                 ]
             },
@@ -5433,7 +5433,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": null
+                        "y": 5.55
                     }
                 ]
             }
@@ -5501,8 +5501,8 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 9.473684210526313,
-                        "hitRate": 74
+                        "y": 10.0,
+                        "hitRate": 75
                     }
                 ]
             }
@@ -5568,8 +5568,8 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 7.692307692307691,
-                        "hitRate": 69
+                        "y": 8.571428571428573,
+                        "hitRate": 71
                     }
                 ]
             }
@@ -5635,8 +5635,8 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 0.0,
-                        "hitRate": 50
+                        "y": 1.818181818181816,
+                        "hitRate": 55
                     }
                 ]
             }
@@ -5702,8 +5702,8 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 5.714285714285717,
-                        "hitRate": 64
+                        "y": 6.666666666666663,
+                        "hitRate": 67
                     }
                 ]
             }
@@ -5769,8 +5769,8 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 7.368421052631579,
-                        "hitRate": 68
+                        "y": 8.0,
+                        "hitRate": 70
                     }
                 ]
             }
@@ -5836,8 +5836,8 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 11.578947368421053,
-                        "hitRate": 79
+                        "y": 12.0,
+                        "hitRate": 80
                     }
                 ]
             }
