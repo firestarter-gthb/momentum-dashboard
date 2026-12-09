@@ -30,7 +30,7 @@ const dashboardData = {
                     1.64,
                     -0.88,
                     1.05,
-                    1.6
+                    1.47
                 ]
             },
             {
@@ -48,7 +48,7 @@ const dashboardData = {
                     1.7,
                     -0.09,
                     0.62,
-                    1.42
+                    1.28
                 ]
             },
             {
@@ -66,7 +66,7 @@ const dashboardData = {
                     0.78,
                     -0.16,
                     1.83,
-                    0.72
+                    0.6
                 ]
             },
             {
@@ -84,7 +84,7 @@ const dashboardData = {
                     1.77,
                     -1.65,
                     1.84,
-                    2.02
+                    1.84
                 ]
             },
             {
@@ -102,7 +102,7 @@ const dashboardData = {
                     2.31,
                     -1.6,
                     -0.07,
-                    2.22
+                    2.15
                 ]
             },
             {
@@ -120,7 +120,7 @@ const dashboardData = {
                     1.67,
                     -1.01,
                     0.55,
-                    1.85
+                    1.83
                 ]
             }
         ]
@@ -1183,7 +1183,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 10.9
+                        "y": 9.04
                     }
                 ]
             }
@@ -1927,7 +1927,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 11.38
+                        "y": 9.37
                     }
                 ]
             }
@@ -2512,7 +2512,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 9.74
+                        "y": 8.4
                     }
                 ]
             }
@@ -3309,7 +3309,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 11.32
+                        "y": 8.61
                     }
                 ]
             }
@@ -4371,7 +4371,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 11.14
+                        "y": 9.77
                     }
                 ]
             }
@@ -5433,7 +5433,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 5.55
+                        "y": 5.01
                     }
                 ]
             }
