@@ -4532,7 +4532,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Dec",
-                        "y": 1.26
+                        "y": 1.25
                     }
                 ]
             },
@@ -4659,7 +4659,7 @@ const dashboardData = {
                     },
                     {
                         "x": "Apr",
-                        "y": -1.67
+                        "y": -1.68
                     },
                     {
                         "x": "May",
